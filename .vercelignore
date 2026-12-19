@@ -1,0 +1,11 @@
+# The page builds from this folder and the desktop app's UI sources it
+# embeds (kenning/apps/desktop). Nothing else of kenning needs to reach Vercel.
+node_modules
+**/node_modules
+dist
+kenning/crates
+kenning/docs
+kenning/.github
+kenning/apps/desktop/src-tauri/*
+!kenning/apps/desktop/src-tauri/icons
+kenning/apps/desktop/shots

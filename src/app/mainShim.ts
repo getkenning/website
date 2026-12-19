@@ -1,8 +1,8 @@
 // Runs inside the guard section's frame, before the desktop app's main
-// window script (apps/desktop/ui). It answers for Kenning's Rust side with
-// Tauri's IPC mock: the window opens on Protection with the guard on, and
-// the page around it says when a swap happens or a step should be taken.
-// The window code itself is the app's, unchanged.
+// window script (kenning/apps/desktop/ui). It answers for Kenning's Rust
+// side with Tauri's IPC mock: the window opens on Protection with the guard
+// on, and the page around it says when a swap happens or a step should be
+// taken. The window code itself is the app's, unchanged.
 
 import { emit } from "@tauri-apps/api/event";
 import { mockIPC, mockWindows } from "@tauri-apps/api/mocks";

@@ -1,0 +1,3 @@
+[submodule "kenning"]
+	path = kenning
+	url = https://github.com/getkenning/kenning.git

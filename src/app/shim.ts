@@ -1,7 +1,8 @@
 // Runs inside the hero's demo frames, before the desktop app's own window
-// script (apps/desktop/ui). It stands in for Kenning's Rust side with Tauri's
-// IPC mock: the frame shows whatever the page around it sends, and reports
-// back what was clicked. The window code itself is the app's, unchanged.
+// script (kenning/apps/desktop/ui). It stands in for Kenning's Rust side
+// with Tauri's IPC mock: the frame shows whatever the page around it sends,
+// and reports back what was clicked. The window code itself is the app's,
+// unchanged.
 
 import { emit } from "@tauri-apps/api/event";
 import { mockIPC, mockWindows } from "@tauri-apps/api/mocks";

@@ -1,15 +1,16 @@
 export const REPO = "https://github.com/getkenning/kenning";
 export const RELEASES = `${REPO}/releases`;
-export const RULES = `${REPO}/blob/main/docs/detection-rules.md`;
+export const SPEC = "https://github.com/getkenning/spec";
+export const RULES = `${SPEC}/blob/main/detection-rules.md`;
 export const INSTALL_CLI = `cargo install --git ${REPO} kenning-cli`;
 
 // Where each claim on the page can be checked.
 const FILE = `${REPO}/blob/main`;
 export const GATE = `${FILE}/docs/desktop-gate.md`;
 export const DENY = `${FILE}/deny.toml`;
-export const CORPUS = `${FILE}/tests/lookalikes/corpus.toml`;
+export const CORPUS = `${SPEC}/blob/main/corpus/lookalikes.toml`;
 export const CLIPBOARD_SRC = `${FILE}/apps/desktop/src-tauri/src/clipboard/windows.rs`;
-export const LABELS_SRC = `${REPO}/tree/main/crates/kenning-labels/data`;
+export const LABELS_SRC = "https://github.com/getkenning/labels/tree/main/data";
 export const CLI_DOCS = `${REPO}#cli-1`;
 export const NETWORK_DOCS = `${REPO}#network`;
 export const FILES_DOCS = `${REPO}#files`;
