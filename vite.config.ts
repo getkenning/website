@@ -17,6 +17,15 @@ export default defineConfig({
   build: {
     assetsInlineLimit: 0,
     rollupOptions: {
+      output: {
+        // Tauri's API and the shims get chunks of their own. In one chunk
+        // with the app's shared code, that code would run before the shim
+        // and find no Tauri to talk to.
+        manualChunks(id) {
+          if (id.includes("/@tauri-apps/api/")) return "tauri";
+          if (id.endsWith("/src/app/mainShim.ts")) return "mainShim";
+        },
+      },
       input: {
         main: resolve(__dirname, "index.html"),
         badge: resolve(__dirname, "app/badge.html"),
