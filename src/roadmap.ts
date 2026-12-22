@@ -10,10 +10,9 @@ export type Item = {
 };
 
 export const STATUS = [
-  "Version 0.1.0",
+  "Version 0.1.0, a beta",
   "Windows 10 and 11",
-  "No installer published yet: build from source",
-  "Installers will not be signed at first, so SmartScreen asks once",
+  "Installers on GitHub, not code-signed yet, so SmartScreen asks once",
   "One maintainer",
 ];
 
@@ -24,15 +23,20 @@ export const ROADMAP: { title: string; items: Item[] }[] = [
       { text: "EVM, Solana, Bitcoin and Tron, with checksums" },
       { text: "Lookalike detection with public rules and 17 test cases" },
       { text: "Badge, lookalike window and details window" },
-      { text: "Command line with JSON output and JSON-RPC" },
+      { text: "Command line with JSON output, JSON-RPC and an MCP server" },
       { text: "Team books, a local journal, Safe{Wallet} import" },
       { text: "On-chain lookups, off by default" },
       { text: "A clipboard guard against clipper malware, with a test" },
+      { text: "First release, with installers on GitHub" },
+      { text: "The engine as a library for Rust, JavaScript, Python, Kotlin and Swift" },
     ],
   },
   {
     title: "Now",
-    items: [{ text: "First release, with installers on GitHub" }],
+    items: [
+      { text: "Engine packages on npm, PyPI, Maven Central, crates.io and SwiftPM" },
+      { text: "The command line from Homebrew and Scoop" },
+    ],
   },
   {
     title: "Next",
@@ -40,7 +44,6 @@ export const ROADMAP: { title: string; items: Item[] }[] = [
       { text: "Linux" },
       { text: "macOS" },
       { text: "Signed installers" },
-      { text: "The engine as a library that open-source wallets can embed" },
       { text: "Detection rules as a versioned specification" },
     ],
   },

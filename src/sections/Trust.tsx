@@ -66,7 +66,7 @@ export function Trust() {
           <Terminal
             lines={[
               ["cmd", "$ cargo test --workspace"],
-              ["ok", "ok  53 core, 17 lookalike cases, 11 network, 7 CLI"],
+              ["ok", "ok  38 engine, 30 core, 17 lookalike cases, 16 network"],
             ]}
           />
           <Check href={CORPUS}>Check the 17 cases</Check>
@@ -96,10 +96,10 @@ export function Trust() {
         </Lift>
         <Lift delay={0.3}>
           <h3>Network off by default</h3>
-          <p>Turn on on-chain lookups if you want them. Only the address is sent, to four public providers listed in the app.</p>
+          <p>Turn on on-chain lookups if you want them. Only the address is sent, to one public provider per network, each listed in the app.</p>
           <Terminal
             lines={[
-              ["dim", "eth.blockscout.com"],
+              ["dim", "eth.blockscout.com   + 5 EVM networks"],
               ["dim", "api.mainnet-beta.solana.com"],
               ["dim", "mempool.space   api.trongrid.io"],
             ]}

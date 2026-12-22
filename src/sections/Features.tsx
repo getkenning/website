@@ -97,7 +97,7 @@ export function Features() {
             What was checked, by whom and when. Useful when a second signer asks how you verified a payout.
           </Row>
 
-          <Row name="On-chain, when you ask" proof="The four providers, listed" href={NETWORK_DOCS} visual={
+          <Row name="On-chain, when you ask" proof="Every provider, listed" href={NETWORK_DOCS} visual={
             <div className="mini-label" aria-hidden="true">
               <b>Never used on chain</b>
               <span>Ethereum via Blockscout</span>
