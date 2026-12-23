@@ -6,6 +6,7 @@
 
 import { emit } from "@tauri-apps/api/event";
 import { mockIPC, mockWindows } from "@tauri-apps/api/mocks";
+import { version } from "../../kenning/apps/desktop/package.json";
 
 mockWindows("main");
 
@@ -46,7 +47,7 @@ const config = {
   trongrid_key: null,
 };
 const overview = {
-  version: "0.1.0",
+  version,
   config,
   paused: false,
   home: "C:\\Users\\you\\.kenning",
