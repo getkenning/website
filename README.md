@@ -18,8 +18,12 @@ npm ci
 npm run dev
 ```
 
-`npm run build` checks the types and writes `dist/`. Vercel deploys `main`
-(`vercel.json`).
+`npm run build` checks the types and writes `dist/`. Vercel builds it with
+`vercel.json`; the project is not connected to GitHub, so after a merge deploy
+by hand with `vercel deploy --prod`.
+
+`public/og.png` is the picture shown when someone shares the link: the hero at
+1200×630, without its buttons. Take it again when the hero changes.
 
 ## Showing a newer version of the app
 

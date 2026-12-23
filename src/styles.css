@@ -1655,6 +1655,9 @@ svg {
   margin-top: 26px;
   color: rgb(255 255 255 / 80%);
 }
+.cta-unsigned {
+  margin-top: 8px;
+}
 .cta-fine a {
   color: var(--white);
   text-underline-offset: 4px;

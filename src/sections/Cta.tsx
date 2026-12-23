@@ -44,11 +44,15 @@ export function Cta() {
         </Magnetic>
       </div>
       <p className="cta-fine">
-        Version 0.1.0 for Windows 10 and 11, free under the MIT licence. macOS and Linux are{" "}
+        For Windows 10 and 11, free under the MIT licence. macOS and Linux are{" "}
         <a href="#roadmap" data-cursor="Jump up" data-cursor-icon="up">
           on the roadmap
         </a>
         .
+      </p>
+      <p className="cta-fine cta-unsigned">
+        The installer is not code-signed yet, so Windows asks before its first run. Its checksum is beside it on the
+        release page.
       </p>
     </section>
   );

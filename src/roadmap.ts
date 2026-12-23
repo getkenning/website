@@ -10,7 +10,7 @@ export type Item = {
 };
 
 export const STATUS = [
-  "Version 0.1.0, a beta",
+  "First released in November 2026",
   "Windows 10 and 11",
   "Installers on GitHub, not code-signed yet, so SmartScreen asks once",
   "One maintainer",
@@ -36,6 +36,7 @@ export const ROADMAP: { title: string; items: Item[] }[] = [
     items: [
       { text: "Engine packages on npm, PyPI, Maven Central, crates.io and SwiftPM" },
       { text: "The command line from Homebrew and Scoop" },
+      { text: "Signed installers" },
     ],
   },
   {
@@ -43,7 +44,6 @@ export const ROADMAP: { title: string; items: Item[] }[] = [
     items: [
       { text: "Linux" },
       { text: "macOS" },
-      { text: "Signed installers" },
       { text: "Detection rules as a versioned specification" },
     ],
   },

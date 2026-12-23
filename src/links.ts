@@ -1,5 +1,6 @@
 export const REPO = "https://github.com/getkenning/kenning";
-export const RELEASES = `${REPO}/releases`;
+// The newest full release; GitHub shows the list while there is none.
+export const RELEASES = `${REPO}/releases/latest`;
 export const SPEC = "https://github.com/getkenning/spec";
 export const RULES = `${SPEC}/blob/main/detection-rules.md`;
 export const INSTALL_CLI = `cargo install --git ${REPO} kenning-cli`;
